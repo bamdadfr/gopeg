@@ -21,13 +21,9 @@
 - [ ] feat: add settings page with sound alert on queue end
 - [ ] feat(settings): add pipeline checkbox to keep or purge intermediary files
 
-## 20261104
-
-- [x] add macos build
-
 ## 20261201
 
 - [ ] add instagram cover maker
 - [ ] add static image + audio snippet maker that feeds into the "Instagram
       Square 8M" pipeline
-- [ ] add new script to start code in dev environment (wayland debian)
+- [x] add new script to start code in dev environment (wayland debian)
