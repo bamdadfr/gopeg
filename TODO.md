@@ -23,7 +23,7 @@
 
 ## 20261201
 
-- [ ] add instagram cover maker
 - [ ] add static image + audio snippet maker that feeds into the "Instagram
       Square 8M" pipeline
+  - discuss if an external oneline wouldn't be easier to do that
 - [x] add new script to start code in dev environment (wayland debian)
